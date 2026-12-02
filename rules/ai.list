@@ -1,5 +1,5 @@
 # ai: 常见 AI 服务合集（ChatGPT、Gemini、Copilot、Perplexity 等），跟 ddgksf2013 的 Ai 规则
-# 自动生成，勿手改。源：sources/ ；共 99 条
+# 自动生成，勿手改。源：sources/ ；共 103 条
 DOMAIN-SUFFIX,ai.com
 DOMAIN-SUFFIX,algolia.net
 DOMAIN-SUFFIX,amazonaws.com
@@ -29,6 +29,7 @@ DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,developerprofiles.google.com
 DOMAIN-SUFFIX,dify.ai
+DOMAIN-SUFFIX,ecto1usercontent.com
 DOMAIN-SUFFIX,edgeservices.bing.com
 DOMAIN-SUFFIX,facebook.com
 DOMAIN-SUFFIX,fbcdn.net
@@ -54,6 +55,8 @@ DOMAIN-SUFFIX,manus.im
 DOMAIN-SUFFIX,manuscdn.com
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,midjourney.com
 DOMAIN-SUFFIX,mistral.ai
 DOMAIN-SUFFIX,muse.ai
@@ -71,6 +74,7 @@ DOMAIN-SUFFIX,segment.io
 DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,stripe.network
 DOMAIN-SUFFIX,wp.com
 DOMAIN-SUFFIX,x.ai
 DOMAIN,ai.google.dev

@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "atmeta.com",
+        "ecto1usercontent.com",
+        "facebook.com",
+        "fbcdn.net",
+        "fbsbx.com",
+        "llamameta.net",
+        "meta-agents-apps.workers.dev",
+        "meta.ai",
+        "meta.com",
+        "metaaiusercontent.com",
+        "metaaivm.com",
+        "muse.ai",
+        "museai.com",
+        "stripe.com",
+        "stripe.network"
+      ],
+      "domain": [
+        "connect.facebook.net",
+        "meta-ohttp-config-prod.fastly-edge.com",
+        "meta-ohttp-relay-prod.fastly-edge.com"
+      ]
+    }
+  ]
+}

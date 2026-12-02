@@ -1,0 +1,21 @@
+# muse-meta: Meta Muse 与关联 Meta/Stripe 域名（统一单一干净出口，防止拆出口或 Stripe 落入国内直连）
+# 自动生成，勿手改。源：sources/ ；共 18 条
+payload:
+  - DOMAIN-SUFFIX,atmeta.com
+  - DOMAIN-SUFFIX,ecto1usercontent.com
+  - DOMAIN-SUFFIX,facebook.com
+  - DOMAIN-SUFFIX,fbcdn.net
+  - DOMAIN-SUFFIX,fbsbx.com
+  - DOMAIN-SUFFIX,llamameta.net
+  - DOMAIN-SUFFIX,meta-agents-apps.workers.dev
+  - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN-SUFFIX,meta.com
+  - DOMAIN-SUFFIX,metaaiusercontent.com
+  - DOMAIN-SUFFIX,metaaivm.com
+  - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,museai.com
+  - DOMAIN-SUFFIX,stripe.com
+  - DOMAIN-SUFFIX,stripe.network
+  - DOMAIN,connect.facebook.net
+  - DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+  - DOMAIN,meta-ohttp-relay-prod.fastly-edge.com

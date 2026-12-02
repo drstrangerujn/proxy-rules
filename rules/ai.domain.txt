@@ -27,6 +27,7 @@
 +.deepmind.google
 +.developerprofiles.google.com
 +.dify.ai
++.ecto1usercontent.com
 +.edgeservices.bing.com
 +.facebook.com
 +.fbcdn.net
@@ -52,6 +53,8 @@
 +.manuscdn.com
 +.meta.ai
 +.meta.com
++.metaaiusercontent.com
++.metaaivm.com
 +.midjourney.com
 +.mistral.ai
 +.muse.ai
@@ -69,6 +72,7 @@
 +.sentry.io
 +.statsigapi.net
 +.stripe.com
++.stripe.network
 +.wp.com
 +.x.ai
 ai.google.dev
