@@ -4,11 +4,22 @@
     {
       "domain_suffix": [
         "atmeta.com",
+        "cdninstagram.com",
+        "ecto1.ai",
         "ecto1usercontent.com",
         "facebook.com",
+        "facebook.net",
+        "fb.com",
+        "fb.gg",
+        "fb.me",
         "fbcdn.net",
         "fbsbx.com",
+        "ig.me",
+        "igcdn.com",
+        "instagram.com",
         "llamameta.net",
+        "m.me",
+        "messenger.com",
         "meta-agents-apps.workers.dev",
         "meta.ai",
         "meta.com",
@@ -16,13 +27,21 @@
         "metaaivm.com",
         "muse.ai",
         "museai.com",
+        "oculus.com",
+        "oculuscdn.com",
         "stripe.com",
-        "stripe.network"
+        "stripe.network",
+        "stripecdn.com",
+        "threads.com",
+        "threads.net",
+        "whatsapp.com",
+        "whatsapp.net"
       ],
       "domain": [
-        "connect.facebook.net",
         "meta-ohttp-config-prod.fastly-edge.com",
-        "meta-ohttp-relay-prod.fastly-edge.com"
+        "meta-ohttp-relay-prod.fastly-edge.com",
+        "stripe-camo.global.ssl.fastly.net",
+        "stripe-images.s3.amazonaws.com"
       ]
     }
   ]
