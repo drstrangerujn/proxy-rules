@@ -1,5 +1,5 @@
 # muse-meta: Meta Muse 与关联 Meta/Instagram/Threads/WhatsApp/Oculus/Stripe 域名（统一单一干净出口，防止拆出口或直连泄露）
-# 自动生成，勿手改。源：sources/ ；共 37 条
+# 自动生成，勿手改。源：sources/ ；共 38 条
 payload:
   - DOMAIN-SUFFIX,atmeta.com
   - DOMAIN-SUFFIX,cdninstagram.com
@@ -15,6 +15,7 @@ payload:
   - DOMAIN-SUFFIX,ig.me
   - DOMAIN-SUFFIX,igcdn.com
   - DOMAIN-SUFFIX,instagram.com
+  - DOMAIN-SUFFIX,llama.com
   - DOMAIN-SUFFIX,llamameta.net
   - DOMAIN-SUFFIX,m.me
   - DOMAIN-SUFFIX,messenger.com

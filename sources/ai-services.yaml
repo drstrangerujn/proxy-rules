@@ -1,0 +1,30 @@
+name: ai-services
+description: 其他 AI 专用域名与租户端点（上游 v2fly google-deepmind 含 Gemini App/AI Studio/NotebookLM/Labs/Antigravity + 常见 AI 服务）
+upstream:
+  - google-deepmind
+extra:
+  suffix:
+    - perplexity.ai
+    - perplexity.com
+    - pplx.ai
+    - poe.com
+    - poecdn.net
+    - mistral.ai
+    - midjourney.com
+    - huggingface.co
+    - hf.co
+    - hf.space
+    - manus.im
+    - manuscdn.com
+    - dify.ai
+    - grazie.ai
+    - groq.com
+    - meta.ai
+    - llama.com
+    - llamameta.net
+  full:
+    - waa-pa.clients6.google.com
+    - copilot.microsoft.com
+    - sydney.bing.com
+    - api.githubcopilot.com
+    - pplx-res.cloudinary.com

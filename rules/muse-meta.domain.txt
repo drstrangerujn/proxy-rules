@@ -12,6 +12,7 @@
 +.ig.me
 +.igcdn.com
 +.instagram.com
++.llama.com
 +.llamameta.net
 +.m.me
 +.messenger.com
