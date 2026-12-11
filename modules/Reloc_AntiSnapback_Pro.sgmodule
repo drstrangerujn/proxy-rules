@@ -1,0 +1,21 @@
+#!name=Reloc Anti-Snapback Pro
+#!desc=按需启用：精准拦截 Apple locationd 实时定位校验与离线基站库(LASD)，并开启 include-all-networks 防止系统守护进程绕过；保留 Apple Maps 底图与搜索，停用虚拟定位后请关闭。
+#!system=ios
+
+[General]
+include-all-networks = true
+
+[Rule]
+# 1. 核心 Wi-Fi/基站实时定位校验
+DOMAIN,gs-loc.apple.com,REJECT
+DOMAIN,gs-loc-cn.apple.com,REJECT
+DOMAIN-SUFFIX,gs-loc.ls-apple.com.akadns.net,REJECT
+DOMAIN-SUFFIX,gs-loc-cn.ls-apple.com.akadns.net,REJECT
+# 2. 实机抓到的 locationd 蓝点/众包定位节点（含中国区 -cn）
+DOMAIN,gsp10-ssl.ls.apple.com,REJECT
+DOMAIN,gsp10-ssl-cn.ls.apple.com,REJECT
+DOMAIN,gsp10-ssl.apple.com,REJECT
+DOMAIN,iphone-ld.apple.com,REJECT
+# 3. 蜂窝基站/Wi-Fi 离线辅助定位数据库 LASD（cl1~cl5 及 -cn）
+DOMAIN-WILDCARD,cl?.apple.com,REJECT
+DOMAIN-WILDCARD,cl?-cn.apple.com,REJECT

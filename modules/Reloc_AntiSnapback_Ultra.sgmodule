@@ -1,0 +1,24 @@
+#!name=Reloc Anti-Snapback Ultra
+#!desc=极限全拦：在 Pro 规则基础上额外拦截 gsp-ssl.ls.apple.com 与 ls.apple.com（会影响 Apple Maps 底图与搜索，请在 Reloc 内切换 OSM/Esri 底图）；停用虚拟定位后请关闭。
+#!system=ios
+
+[General]
+include-all-networks = true
+
+[Rule]
+# 1. 核心 Wi-Fi/基站实时定位校验
+DOMAIN,gs-loc.apple.com,REJECT
+DOMAIN,gs-loc-cn.apple.com,REJECT
+DOMAIN-SUFFIX,gs-loc.ls-apple.com.akadns.net,REJECT
+DOMAIN-SUFFIX,gs-loc-cn.ls-apple.com.akadns.net,REJECT
+# 2. 实机抓到的 locationd 蓝点/众包定位节点（含中国区 -cn）
+DOMAIN,gsp10-ssl.ls.apple.com,REJECT
+DOMAIN,gsp10-ssl-cn.ls.apple.com,REJECT
+DOMAIN,gsp10-ssl.apple.com,REJECT
+DOMAIN,iphone-ld.apple.com,REJECT
+# 3. 蜂窝基站/Wi-Fi 离线辅助定位数据库 LASD（cl1~cl5 及 -cn）
+DOMAIN-WILDCARD,cl?.apple.com,REJECT
+DOMAIN-WILDCARD,cl?-cn.apple.com,REJECT
+# 4. 极限全拦（会影响 Apple Maps 底图与搜索，请在 Reloc 内切换 OSM/Esri 底图）
+DOMAIN,gsp-ssl.ls.apple.com,REJECT
+DOMAIN-SUFFIX,ls.apple.com,REJECT

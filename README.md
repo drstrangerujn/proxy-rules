@@ -78,3 +78,8 @@ xAI 不对中国大陆提供服务，`xai-grok` 建议走美国、日本、德�
 - `sources/*.list`：手写的 classical 规则（DOMAIN / DOMAIN-SUFFIX / DOMAIN-KEYWORD）
 
 本地预览：`pip install pyyaml && python3 build.py`
+
+## Surge 模块（`modules/`）
+
+- `modules/Reloc_AntiSnapback_Pro.sgmodule`：Reloc Pro 按需防回弹模块（拦截 `gs-loc*`、`gsp10-ssl*`、`iphone-ld.apple.com` 与离线基站库 `cl1~5(-cn)`，开启 `include-all-networks = true`，保留 Apple Maps 底图与搜索）。
+- `modules/Reloc_AntiSnapback_Ultra.sgmodule`：极限全拦版，在 Pro 基础上额外拦截 `gsp-ssl.ls.apple.com` 与 `DOMAIN-SUFFIX,ls.apple.com`（需配合 OSM/Esri 底图使用）。
