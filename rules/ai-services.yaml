@@ -1,5 +1,5 @@
 # ai-services: 其他 AI 专用域名与租户端点（上游 v2fly google-deepmind 含 Gemini App/AI Studio/NotebookLM/Labs/Antigravity + 常见 AI 服务）
-# 自动生成，勿手改。源：sources/ ；共 80 条
+# 自动生成，勿手改。源：sources/ ；共 81 条
 payload:
   - DOMAIN-SUFFIX,ai.studio
   - DOMAIN-SUFFIX,aicode.googleapis.com
@@ -15,6 +15,7 @@ payload:
   - DOMAIN-SUFFIX,dify.ai
   - DOMAIN-SUFFIX,flow.google
   - DOMAIN-SUFFIX,flow.google.com
+  - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,geller-pa.googleapis.com
   - DOMAIN-SUFFIX,gemini.google
   - DOMAIN-SUFFIX,gemini.google.com
