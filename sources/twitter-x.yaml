@@ -1,0 +1,9 @@
+name: twitter-x
+description: X / Twitter 独立分流（与 Grok AI 解耦，避免刷图刷视频消耗原生 IP 配额）
+upstream:
+  - twitter
+extra:
+  suffix:
+    - x.com
+  full: []
+  keyword: []

@@ -1,0 +1,13 @@
+name: grok-ai
+description: xAI / Grok / Grok Bot / Cursor（纯 AI，不含 X/Twitter 媒体与信息流）
+upstream:
+  - xai
+  - cursor
+extra:
+  suffix:
+    - grokusercontent.com
+    - cursorvm.com
+    - x.ai
+    - grok.com
+  full: []
+  keyword: []

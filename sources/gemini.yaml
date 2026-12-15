@@ -1,0 +1,9 @@
+name: gemini
+description: Google Gemini App / Web / AI Studio / NotebookLM / Labs / Antigravity / DeepMind（上游 v2fly google-deepmind + 语音/风控伴生端点）
+upstream:
+  - google-deepmind
+extra:
+  suffix: []
+  full:
+    - waa-pa.clients6.google.com
+    - assistant-s3-pa.googleapis.com
