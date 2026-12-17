@@ -1,5 +1,5 @@
 # openai: OpenAI / ChatGPT / Sora（含生图、登录风控、语音）
-# 自动生成，勿手改。源：sources/ ；共 41 条
+# 自动生成，勿手改。源：sources/ ；共 42 条
 DOMAIN-SUFFIX,ai.com
 DOMAIN-SUFFIX,arkoselabs.com
 DOMAIN-SUFFIX,chat.com
@@ -18,6 +18,7 @@ DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,prodregistryv2.org
 DOMAIN-SUFFIX,searchgpt.com
