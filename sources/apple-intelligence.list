@@ -1,19 +1,26 @@
 # Apple Intelligence / Siri 走代理规则
-# 更新 2026-09-11：补全 PCC 与 Private Relay 端点
-# 用法：RULE-SET,appleai.list,"🚀 手动选择"  ← 该组必须选美国节点
+# 更新 2026-12-23：补全 iOS 26–27 相册高质量消除 / PCC 盲签名 / ROPES / Akamai 中继端点（参考 AppleFlow v1.0.3）
+# 用法：RULE-SET,apple-intelligence-scoped.list,"🍎 苹果智能"  ← 该组必须选支持 UDP/QUIC 的美国节点
 
 # ── Siri 与 Apple Intelligence 核心（必需）──
 DOMAIN,guzzoni.apple.com
 DOMAIN-SUFFIX,guzzoni.apple.com
 DOMAIN-SUFFIX,guzzoni.smoot.apple.com
 DOMAIN-SUFFIX,smoot.apple.com
+DOMAIN,api-siri-prod.apple.com
 DOMAIN-KEYWORD,siri
+
+# ── PCC 盲签名、ROPES 网关与相册高质量消除云端节点（iOS 26–27 必需）──
+DOMAIN-SUFFIX,issuer.apple.com
+DOMAIN-SUFFIX,ropes.apple.com
+DOMAIN-SUFFIX,app.apple.com
 
 # ── Private Relay / mask 端点（必需，PCC 走这些）──
 DOMAIN,mask.apple-dns.net
 DOMAIN,mask-t.apple-dns.net
 DOMAIN,mask-api.icloud.com
 DOMAIN,mask-api.fe.apple-dns.net
+DOMAIN,mask-canary.icloud.com
 DOMAIN-SUFFIX,mask.icloud.com
 DOMAIN-SUFFIX,mask-h2.icloud.com
 DOMAIN,apple-relay.apple.com
@@ -22,6 +29,7 @@ DOMAIN,apple-relay.fastly-edge.com
 DOMAIN-SUFFIX,apple-relay.apple.com
 DOMAIN-SUFFIX,apple-relay.cloudflare.com
 DOMAIN-SUFFIX,apple-relay.fastly-edge.com
+DOMAIN-SUFFIX,apple-relay.akamaized.net
 DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net
 DOMAIN-SUFFIX,cp4.cloudflare.com
 

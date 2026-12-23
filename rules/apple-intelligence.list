@@ -1,5 +1,7 @@
 # apple-intelligence: Apple Intelligence / Siri 走代理规则
-# 自动生成，勿手改。源：sources/ ；共 16 条
+# 自动生成，勿手改。源：sources/ ；共 22 条
+DOMAIN-SUFFIX,app.apple.com
+DOMAIN-SUFFIX,apple-relay.akamaized.net
 DOMAIN-SUFFIX,apple-relay.apple.com
 DOMAIN-SUFFIX,apple-relay.cloudflare.com
 DOMAIN-SUFFIX,apple-relay.fastly-edge.com
@@ -8,11 +10,15 @@ DOMAIN-SUFFIX,cp4.cloudflare.com
 DOMAIN-SUFFIX,gateway.icloud.com
 DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
 DOMAIN-SUFFIX,guzzoni.apple.com
+DOMAIN-SUFFIX,issuer.apple.com
 DOMAIN-SUFFIX,mask-h2.icloud.com
 DOMAIN-SUFFIX,mask.icloud.com
+DOMAIN-SUFFIX,ropes.apple.com
 DOMAIN-SUFFIX,smoot.apple.com
+DOMAIN,api-siri-prod.apple.com
 DOMAIN,mask-api.fe.apple-dns.net
 DOMAIN,mask-api.icloud.com
+DOMAIN,mask-canary.icloud.com
 DOMAIN,mask-t.apple-dns.net
 DOMAIN,mask.apple-dns.net
 DOMAIN-KEYWORD,siri
