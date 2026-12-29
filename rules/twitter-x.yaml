@@ -1,5 +1,5 @@
 # twitter-x: X / Twitter 独立分流（与 Grok AI 解耦，避免刷图刷视频消耗原生 IP 配额）
-# 自动生成，勿手改。源：sources/ ；共 24 条
+# 自动生成，勿手改。源：sources/ ；共 25 条
 payload:
   - DOMAIN-SUFFIX,ads-twitter.com
   - DOMAIN-SUFFIX,cms-twdigitalassets.com
@@ -25,3 +25,4 @@ payload:
   - DOMAIN-SUFFIX,twvid.com
   - DOMAIN-SUFFIX,vine.co
   - DOMAIN-SUFFIX,x.com
+  - DOMAIN,o30969.ingest.us.sentry.io

@@ -27,6 +27,9 @@
         "twvid.com",
         "vine.co",
         "x.com"
+      ],
+      "domain": [
+        "o30969.ingest.us.sentry.io"
       ]
     }
   ]

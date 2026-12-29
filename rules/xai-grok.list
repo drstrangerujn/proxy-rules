@@ -1,5 +1,5 @@
 # xai-grok: xAI / Grok / Grok Bot / X(Twitter)
-# 自动生成，勿手改。源：sources/ ；共 34 条
+# 自动生成，勿手改。源：sources/ ；共 35 条
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,cms-twdigitalassets.com
 DOMAIN-SUFFIX,cursor-cdn.com
@@ -34,3 +34,4 @@ DOMAIN-SUFFIX,twvid.com
 DOMAIN-SUFFIX,vine.co
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,x.com
+DOMAIN,o30969.ingest.us.sentry.io
