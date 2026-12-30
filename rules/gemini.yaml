@@ -1,5 +1,5 @@
 # gemini: Google Gemini App / Web / AI Studio / NotebookLM / Labs / Antigravity / DeepMind（上游 v2fly google-deepmind + 语音/风控伴生端点）
-# 自动生成，勿手改。源：sources/ ；共 63 条
+# 自动生成，勿手改。源：sources/ ；共 66 条
 payload:
   - DOMAIN-SUFFIX,ai.dev
   - DOMAIN-SUFFIX,ai.google.dev
@@ -19,6 +19,7 @@ payload:
   - DOMAIN-SUFFIX,gemini.gstatic.com
   - DOMAIN-SUFFIX,gemma.ai
   - DOMAIN-SUFFIX,generativeai.google
+  - DOMAIN-SUFFIX,google.ai
   - DOMAIN-SUFFIX,jules.google
   - DOMAIN-SUFFIX,jules.google.com
   - DOMAIN-SUFFIX,labs.google
@@ -30,6 +31,7 @@ payload:
   - DOMAIN-SUFFIX,notebooklm.google.com
   - DOMAIN-SUFFIX,opal.google
   - DOMAIN-SUFFIX,opal.google.com
+  - DOMAIN-SUFFIX,stitch.google.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN,aicode.clients.google.com
   - DOMAIN,aicode.clients6.google.com
@@ -61,6 +63,7 @@ payload:
   - DOMAIN,notebooklm.googleapis.com
   - DOMAIN,proactivebackend-pa.googleapis.com
   - DOMAIN,robinfrontend-pa.googleapis.com
+  - DOMAIN,stitch.googleapis.com
   - DOMAIN,waa-pa.clients6.google.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com

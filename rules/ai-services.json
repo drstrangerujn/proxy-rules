@@ -22,6 +22,7 @@
         "gemini.gstatic.com",
         "gemma.ai",
         "generativeai.google",
+        "google.ai",
         "grazie.ai",
         "groq.com",
         "hf.co",
@@ -50,6 +51,7 @@
         "poe.com",
         "poecdn.net",
         "pplx.ai",
+        "stitch.google.com",
         "stitch.withgoogle.com"
       ],
       "domain": [
@@ -85,6 +87,7 @@
         "pplx-res.cloudinary.com",
         "proactivebackend-pa.googleapis.com",
         "robinfrontend-pa.googleapis.com",
+        "stitch.googleapis.com",
         "sydney.bing.com",
         "waa-pa.clients6.google.com",
         "webchannel-alkalimakersuite-pa.clients.google.com",
