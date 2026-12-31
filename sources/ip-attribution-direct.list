@@ -1,0 +1,21 @@
+# 抖音 / 小红书 / 牵手 媒体与图片 CDN 直连例外（必须排在 ip-attribution-api.list 之前）
+# 抖音媒体 / 直播 / 图片 / 音乐 CDN（来源 cazi-cc/douyin-ip media.list）
+DOMAIN-SUFFIX,douyincdn.com
+DOMAIN-SUFFIX,douyinliving.com
+DOMAIN-SUFFIX,douyinvod.com
+DOMAIN-SUFFIX,idouyinvod.com
+DOMAIN-SUFFIX,douyinpic.com
+DOMAIN-SUFFIX,douyinstatic.com
+DOMAIN-SUFFIX,bytegecko.com
+DOMAIN-SUFFIX,byteeffecttos.com
+DOMAIN-SUFFIX,byteimg.com
+DOMAIN-SUFFIX,ecombdimg.com
+DOMAIN-SUFFIX,bytehwm.com
+DOMAIN-SUFFIX,bytecdn.com
+DOMAIN-SUFFIX,zjcdn.com
+DOMAIN-KEYWORD,awememusicpgc
+# 小红书图片 / 视频 CDN 与 OCR 直连例外（来源 SunsetMkt/anti-ip-attribution）
+DOMAIN,dotsocr.xiaohongshu.com
+DOMAIN-SUFFIX,xhscdn.com
+DOMAIN-SUFFIX,xhscdn.net
+DOMAIN-SUFFIX,rednotecdn.com

@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "amemv.com",
+        "qianshouapp.cn",
+        "qianshouapp.com",
+        "rednote.com",
+        "rnote.com",
+        "snssdk.com",
+        "xiaohongshu.com"
+      ],
+      "domain": [
+        "sso.douyin.com",
+        "www.douyin.com"
+      ]
+    }
+  ]
+}

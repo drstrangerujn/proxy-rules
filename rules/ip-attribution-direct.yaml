@@ -1,0 +1,21 @@
+# ip-attribution-direct: 抖音 / 小红书 / 牵手 媒体与图片 CDN 直连例外（必须排在 ip-attribution-api.list 之前）
+# 自动生成，勿手改。源：sources/ ；共 18 条
+payload:
+  - DOMAIN-SUFFIX,bytecdn.com
+  - DOMAIN-SUFFIX,byteeffecttos.com
+  - DOMAIN-SUFFIX,bytegecko.com
+  - DOMAIN-SUFFIX,bytehwm.com
+  - DOMAIN-SUFFIX,byteimg.com
+  - DOMAIN-SUFFIX,douyincdn.com
+  - DOMAIN-SUFFIX,douyinliving.com
+  - DOMAIN-SUFFIX,douyinpic.com
+  - DOMAIN-SUFFIX,douyinstatic.com
+  - DOMAIN-SUFFIX,douyinvod.com
+  - DOMAIN-SUFFIX,ecombdimg.com
+  - DOMAIN-SUFFIX,idouyinvod.com
+  - DOMAIN-SUFFIX,rednotecdn.com
+  - DOMAIN-SUFFIX,xhscdn.com
+  - DOMAIN-SUFFIX,xhscdn.net
+  - DOMAIN-SUFFIX,zjcdn.com
+  - DOMAIN,dotsocr.xiaohongshu.com
+  - DOMAIN-KEYWORD,awememusicpgc

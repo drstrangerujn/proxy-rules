@@ -1,0 +1,9 @@
++.amemv.com
++.qianshouapp.cn
++.qianshouapp.com
++.rednote.com
++.rnote.com
++.snssdk.com
++.xiaohongshu.com
+sso.douyin.com
+www.douyin.com
