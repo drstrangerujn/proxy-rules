@@ -1,9 +1,13 @@
 +.amemv.com
++.awemeughun.com
++.douyin.com
++.ecombdapi.com
++.iesdouyin.com
 +.qianshouapp.cn
 +.qianshouapp.com
 +.rednote.com
 +.rnote.com
 +.snssdk.com
++.toutiaoapi.com
 +.xiaohongshu.com
-sso.douyin.com
-www.douyin.com
++.zijieapi.com

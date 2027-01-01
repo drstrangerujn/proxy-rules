@@ -1,0 +1,13 @@
+# 国内 App 内置 HTTPDNS 屏蔽（逼迫抖音 / 小红书回落系统 DNS 走 Surge Fake-IP 域名分流，不绕过规则直连裸 IP）
+# 字节跳动 / 火山引擎 HTTPDNS
+DOMAIN,dig.bdurl.net
+DOMAIN,httpdns.volcengineapi.com
+# 阿里云 HTTPDNS（小红书主力，不影响 dns.alidns.com 223.5.5.5）
+DOMAIN,httpdns.aliyuncs.com
+DOMAIN,httpdns-api.aliyuncs.com
+DOMAIN,httpdns-sc.aliyuncs.com
+IP-CIDR,203.107.1.0/24,no-resolve
+# 腾讯 DNSPod HTTPDNS（不影响 119.29.29.29 与 doh.pub）
+IP-CIDR,119.29.29.98/32,no-resolve
+IP-CIDR,119.29.29.99/32,no-resolve
+IP-CIDR,118.89.204.198/23,no-resolve

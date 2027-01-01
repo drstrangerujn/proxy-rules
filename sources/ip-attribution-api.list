@@ -1,13 +1,17 @@
 # 抖音 / 小红书 / 牵手 IP 归属地与业务 API 分流（指向 🌏 IP归属地）
-# 抖音 API / 登录 / Web（来源 cazi-cc/douyin-ip api.list + SunsetMkt）
-DOMAIN-SUFFIX,snssdk.com
+# 抖音全量业务 / 评论 / 归属地 API 域（视频图片直播 CDN 已由 ip-attribution-direct.list 提前拦截直连）
 DOMAIN-SUFFIX,amemv.com
-DOMAIN,sso.douyin.com
-DOMAIN,www.douyin.com
-# 小红书 / RedNote 业务与归属地 API（来源 SunsetMkt/anti-ip-attribution）
-DOMAIN-SUFFIX,xiaohongshu.com
+DOMAIN-SUFFIX,awemeughun.com
+DOMAIN-SUFFIX,douyin.com
+DOMAIN-SUFFIX,ecombdapi.com
+DOMAIN-SUFFIX,iesdouyin.com
+DOMAIN-SUFFIX,snssdk.com
+DOMAIN-SUFFIX,toutiaoapi.com
+DOMAIN-SUFFIX,zijieapi.com
+# 小红书 / RedNote 业务与归属地 API（图片/视频 CDN 已由 ip-attribution-direct.list 提前拦截直连）
 DOMAIN-SUFFIX,rednote.com
 DOMAIN-SUFFIX,rnote.com
+DOMAIN-SUFFIX,xiaohongshu.com
 # 牵手恋爱 App（初版主域，后续连手机实机抓包补细 API/CDN 拆分）
 DOMAIN-SUFFIX,qianshouapp.cn
 DOMAIN-SUFFIX,qianshouapp.com

@@ -4,16 +4,18 @@
     {
       "domain_suffix": [
         "amemv.com",
+        "awemeughun.com",
+        "douyin.com",
+        "ecombdapi.com",
+        "iesdouyin.com",
         "qianshouapp.cn",
         "qianshouapp.com",
         "rednote.com",
         "rnote.com",
         "snssdk.com",
-        "xiaohongshu.com"
-      ],
-      "domain": [
-        "sso.douyin.com",
-        "www.douyin.com"
+        "toutiaoapi.com",
+        "xiaohongshu.com",
+        "zijieapi.com"
       ]
     }
   ]
