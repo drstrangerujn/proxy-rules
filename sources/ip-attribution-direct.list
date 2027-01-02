@@ -1,4 +1,4 @@
-# 抖音 / 小红书 / 牵手 媒体与图片 CDN 直连例外（必须排在 ip-attribution-api.list 之前）
+# 抖音 / 小红书 / 牵手 / Soul 媒体与图片 CDN 直连例外（必须排在 ip-attribution-api.list 之前）
 # 抖音媒体 / 直播 / 图片 / 音乐 CDN（来源 cazi-cc/douyin-ip media.list）
 DOMAIN-SUFFIX,douyincdn.com
 DOMAIN-SUFFIX,douyinliving.com
@@ -19,3 +19,7 @@ DOMAIN,dotsocr.xiaohongshu.com
 DOMAIN-SUFFIX,xhscdn.com
 DOMAIN-SUFFIX,xhscdn.net
 DOMAIN-SUFFIX,rednotecdn.com
+# Soul 图片与静态 CDN 直连例外（来源 SunsetMkt/anti-ip-attribution + DNS CNAME 核实）
+DOMAIN,china-img.soulapp.cn
+DOMAIN,img.soulapp.cn
+DOMAIN,static.soulapp.cn

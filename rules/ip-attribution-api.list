@@ -1,5 +1,5 @@
-# ip-attribution-api: 抖音 / 小红书 / 牵手 IP 归属地与业务 API 分流（指向 🌏 IP归属地）
-# 自动生成，勿手改。源：sources/ ；共 13 条
+# ip-attribution-api: 抖音 / 小红书 / 牵手 / Soul IP 归属地与业务 API 分流（指向 🌏 IP归属地）
+# 自动生成，勿手改。源：sources/ ；共 14 条
 DOMAIN-SUFFIX,amemv.com
 DOMAIN-SUFFIX,awemeughun.com
 DOMAIN-SUFFIX,douyin.com
@@ -10,6 +10,7 @@ DOMAIN-SUFFIX,qianshouapp.com
 DOMAIN-SUFFIX,rednote.com
 DOMAIN-SUFFIX,rnote.com
 DOMAIN-SUFFIX,snssdk.com
+DOMAIN-SUFFIX,soulapp.cn
 DOMAIN-SUFFIX,toutiaoapi.com
 DOMAIN-SUFFIX,xiaohongshu.com
 DOMAIN-SUFFIX,zijieapi.com

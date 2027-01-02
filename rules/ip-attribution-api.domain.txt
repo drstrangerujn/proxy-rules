@@ -8,6 +8,7 @@
 +.rednote.com
 +.rnote.com
 +.snssdk.com
++.soulapp.cn
 +.toutiaoapi.com
 +.xiaohongshu.com
 +.zijieapi.com

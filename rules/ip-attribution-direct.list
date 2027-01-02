@@ -1,5 +1,5 @@
-# ip-attribution-direct: 抖音 / 小红书 / 牵手 媒体与图片 CDN 直连例外（必须排在 ip-attribution-api.list 之前）
-# 自动生成，勿手改。源：sources/ ；共 18 条
+# ip-attribution-direct: 抖音 / 小红书 / 牵手 / Soul 媒体与图片 CDN 直连例外（必须排在 ip-attribution-api.list 之前）
+# 自动生成，勿手改。源：sources/ ；共 21 条
 DOMAIN-SUFFIX,bytecdn.com
 DOMAIN-SUFFIX,byteeffecttos.com
 DOMAIN-SUFFIX,bytegecko.com
@@ -16,5 +16,8 @@ DOMAIN-SUFFIX,rednotecdn.com
 DOMAIN-SUFFIX,xhscdn.com
 DOMAIN-SUFFIX,xhscdn.net
 DOMAIN-SUFFIX,zjcdn.com
+DOMAIN,china-img.soulapp.cn
 DOMAIN,dotsocr.xiaohongshu.com
+DOMAIN,img.soulapp.cn
+DOMAIN,static.soulapp.cn
 DOMAIN-KEYWORD,awememusicpgc
